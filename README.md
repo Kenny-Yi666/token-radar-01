@@ -17,3 +17,7 @@ Requires Node.js 22.18 or later, standard library only. It writes `board.json`, 
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
+
+## My Agensi skills
+
+I also publish AI agent skills on [Agensi](https://www.agensi.io/creators/creator-1342) — including **Scope-First Bug Bounty: Find Deep Flaws, Get Paid** ($1), a scope-first method for finding deep logic flaws in bug bounty programs and writing reports that get accepted.
